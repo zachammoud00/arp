@@ -45,7 +45,7 @@ This enables PC2 to send an ARP reply toward PC1:
 
 <img src = "/images/PC2-arp-reply.png" alt= "PC2 arp reply" width="500">
 
-PC2 then replies, **BUT** the target MAC address field has been filled with PC2 MAC address for interface eth0. The ARP reply is sent using a layer 2 unicast address toward destined for PC1, the reason for this is PC2 can derive PC1's MAC address from the ARP request packet and use this information to forward the reply.
+PC2 then replies, **BUT** the sender MAC address field has been filled with PC2 MAC address for interface eth0, and the target MAC address is filled with PC1 MAC address. The ARP reply is sent using a layer 2 unicast address destined for PC1, the reason for this is PC2 can derive PC1's MAC address from the ARP request packet and use this information to forward the ARP reply.
 
 ## Step 3
 
