@@ -28,4 +28,17 @@ After PC1 realises that it does not know PC2 MAC address, it determines that it 
 
 An ARP request is sent from PC1:
 
+<img src = "/images/PC1-arp.jpg" alt= "PC1 ethernet header for ARP" width="500">
+
+The source address is PC1s MAC address but the destination address is FF:FF:FF:FF:FF:FF which is the Layer 2 broadcast address - this means that this frame is flooded out every interface. 
+
+When the switch receives this frame it checks the Layer 2 ethernet frame header and sees the Layer 2 broadcast address and then **floods this frame out every interface, except for the interface the frame was received on**- in this case the only active interface is ge-0/0/2.0 toward PC2. 
+
+PC2 receives the interface and checks the ethernet frame field, it realises its a broadcast address and de-encapsulates the ethernet header and then notices that the ARP header contains its own IP address in the target IP address field:
+
+
+<img src = "/images/PC2-arp-ip.jpg" alt= "PC2 check IP header" width="500">
+
+
+
 
