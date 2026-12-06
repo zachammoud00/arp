@@ -51,7 +51,7 @@ PC2 then replies, **BUT** the target MAC address field has been filled with PC2 
 
 At this point, PC1 will receive the ARP reply and update its ARP cache and be able to forward frames across the layer 2 segment. PC2 does not need to send an ARP because it can update its ARP table with the information it received from the ARP request from PC1 - both devices can now communicate with each other.
 
-<img src = "/images/wireshark-pings.png" alt= "PC2 arp reply" width="500">
+<img src = "/images/wireshark-ping.png" alt= "Wireshark Pings" width="500">
 
 
 
