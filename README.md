@@ -1,7 +1,7 @@
 # Address Resolution Protocol (ARP)
 
 ## What is ARP?
-A protocol which maps IP addresses to physical MAC addresses on a local network so devices can send Layer 2 frames to each other.
+A protocol which maps IP addresses to physical MAC addresses on a local network so devices can communicate with each other.
 
 ## Topology
 
@@ -37,7 +37,11 @@ When the switch receives this frame it checks the Layer 2 ethernet frame header 
 PC2 receives the interface and checks the ethernet frame field, it realises its a broadcast address and de-encapsulates the ethernet header and then notices that the ARP header contains its own IP address in the target IP address field:
 
 
-<img src = "/images/PC2-arp-ip.jpg" alt= "PC2 check IP header" width="500">
+<img src = "/images/PC2-arp-ip.png" alt= "PC2 check IP header" width="500">
+
+This enables PC2 to send an ARP reply toward PC1: 
+
+<img src = "/images/PC2-arp-reply.png" alt= "PC2 arp reply" width="500">
 
 
 
