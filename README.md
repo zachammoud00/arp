@@ -29,8 +29,3 @@ After PC1 realises that it does not know PC2 MAC address, it determines that it 
 An ARP request is sent from PC1:
 
 
-
-
-
-{insert image here at later date, forgot to screenshot}
-
