@@ -39,10 +39,19 @@ PC2 receives the interface and checks the ethernet frame field, it realises its 
 
 <img src = "/images/PC2-arp-ip.png" alt= "PC2 check IP header" width="500">
 
+It should be noted that the target mac address field within the ARP header is set to 00:00:00:00:00:00. 
+
 This enables PC2 to send an ARP reply toward PC1: 
 
 <img src = "/images/PC2-arp-reply.png" alt= "PC2 arp reply" width="500">
 
+PC2 then replies, **BUT** the target MAC address field has been filled with PC2 MAC address for interface eth0. The ARP reply is sent using a layer 2 unicast address toward destined for PC1, the reason for this is PC2 can derive PC1's MAC address from the ARP request packet and use this information to forward the reply.
+
+## Step 3
+
+At this point, PC1 will receive the ARP reply and update its ARP cache and be able to forward frames across the layer 2 segment. PC2 does not need to send an ARP because it can update its ARP table with the information it received from the ARP request from PC1 - both devices can now communicate with each other.
+
+<img src = "/images/wireshark-pings.png" alt= "PC2 arp reply" width="500">
 
 
 
