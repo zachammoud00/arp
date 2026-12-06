@@ -5,4 +5,4 @@ A protocol which maps IP addresses to physical MAC addresses on a local network 
 
 ## Topology
 
-<img src="/images/arp-topology.svg" alt="ARP topology" width="500">
+<img src="/images/arp-topology.drawio.svg" alt="ARP topology" width="500">
