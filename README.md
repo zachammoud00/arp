@@ -50,6 +50,8 @@ The sender MAC address field has been filled with PC2 MAC address for interface 
 
 At this point, PC1 will receive the ARP reply and update its ARP cache and be able to forward frames across the layer 2 segment. PC2 does not need to send an ARP request of its own because it can update its ARP table with the information it received from the ARP request from PC1 - both devices should now be able to communicate with each other over the local segment.
 
+The screenshot below shows a sequence of ping request from PC1 and ping replies for PC2:
+
 <img src = "/images/wireshark-ping.png" alt= "Wireshark Pings" width="600">
 
 
